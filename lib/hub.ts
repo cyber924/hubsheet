@@ -1,7 +1,8 @@
 import seed from './hub-seed.json';
 import type {HubImage} from './types';
-const base='https://firestore.googleapis.com/v1/projects/studio-9240700230-1dd9a/databases/(default)/documents';
-const key='AIzaSyDEpFAsf1fI65xXklKYsukAWFYw5bzaHyc'; // Public Firebase browser configuration, not a server credential.
+import { FIREBASE_PROJECT_ID, FIREBASE_WEB_API_KEY } from './firebase-config.mjs';
+const base=`https://firestore.googleapis.com/v1/projects/${FIREBASE_PROJECT_ID}/databases/(default)/documents`;
+const key=FIREBASE_WEB_API_KEY;
 export const cachedImages=seed as HubImage[];
 let cache:{at:number;images:HubImage[]}|null=null;
 export async function readHubImage(id:string){
