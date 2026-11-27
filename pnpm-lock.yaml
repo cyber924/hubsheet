@@ -150,7 +150,8 @@ importers:
 
 packages:
 
-  three@0.180.0: {}
+  three@0.180.0:
+    resolution: {tarball: 'https://registry.npmjs.org/three/-/three-0.180.0.tgz'}
 
   '@alloc/quick-lru@5.2.0':
     resolution: {integrity: sha512-UrcABB+4bUrFABwbluTIBErXwvbsU/V7TZWfmbgJfbkwiBuziS9gxdODUyuiecfdGQ85jglMW6juS3+z5TsKLw==}
